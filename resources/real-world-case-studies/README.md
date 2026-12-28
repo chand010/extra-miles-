@@ -19,7 +19,7 @@ Use these reports to learn how incidents unfold in real environments, how teams 
   Practical examples and case studies from production engineering.
 - **The Pragmatic Engineer: Incident Review and Postmortem Best Practices** — https://blog.pragmaticengineer.com/postmortem-best-practices/  
   A guide to learning from production incidents and public postmortems.
-- **Awesome Tech Postmortems** — https://github.com/danluu/post-mortems  
+- **Awesome Tech Postmortems** — https://github.com/snakescott/awesome-tech-postmortems  
   A curated collection of public engineering incident reports.
 
 ## Case-study analysis template
