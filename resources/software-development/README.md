@@ -22,6 +22,11 @@
 - **HTTP Semantics (RFC 9110)** — https://www.rfc-editor.org/rfc/rfc9110  
   Core HTTP semantics for API and backend developers.
 
+## System design and architecture
+
+- [Learn System Design — Interactive Course and Labs](./interactive-system-design-course.md)  
+  Interactive lessons and simulations for load balancing, caching, sharding, replication, queues, rate limiting and distributed systems.
+
 ## Engineering practices
 
 - **Google Engineering Practices** — https://google.github.io/eng-practices/  
