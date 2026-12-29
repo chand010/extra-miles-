@@ -1,18 +1,29 @@
 # Learning Resources
 
-A curated personal library of books, courses, technical writeups, documentation, tools, and research links.
+A curated personal library of books, courses, technical writeups, documentation, tools, labs and research links. Each entry should include practical learning guidance, not just a bookmark.
 
 ## Categories
 
 - [Exploit Development](./exploit-development/)
 - [Web Application Security](./web-application-security/)
-- [Network Security](./network-security/)
-- [Digital Forensics & Incident Response](./digital-forensics/)
-- [Cloud & Infrastructure Security](./cloud-security/)
-- [Malware Analysis & Reverse Engineering](./malware-analysis/)
-- [Defensive Security & SOC](./defensive-security/)
-- [General Cybersecurity](./general-cybersecurity/)
+- [Networking](./networking/)
+- [Operating Systems](./operating-systems/)
+- [Defensive Security, SOC & Threat Intelligence](./defensive-security-threat-intelligence/)
+- [Cloud & DevOps](./cloud-devops/)
+- [Software Development & System Design](./software-development/)
+- [Real-World Case Studies](./real-world-case-studies/)
 
 ## Resource entry format
 
-Each resource should record its title, URL, type, topic, source/author, a concise summary, prerequisites, and personal learning status or notes. Keep original links and attribution; this repository is an index and set of notes, not a copy of copyrighted books or articles.
+Each resource should record its title, original URL, type, category, level, source/author, concise summary, prerequisites, practical exercises, limitations and personal learning status or notes. Keep original links and attribution; this repository is an index and set of notes, not a copy of copyrighted books or articles.
+
+## Learning workflow
+
+1. Check prerequisites and follow a sensible progression.
+2. Complete the lesson, course or lab.
+3. Verify concepts with code, commands, diagrams or a controlled lab.
+4. Write down findings and unresolved questions.
+5. Produce portfolio evidence where appropriate: a lab report, secure implementation, detection rule, architecture diagram or incident analysis.
+6. Update your learning log honestly.
+
+Use only systems you own or are explicitly authorized to test. Treat attack scenarios as learning material, and distinguish fictional simulations from verified incidents.
