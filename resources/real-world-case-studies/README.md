@@ -10,6 +10,8 @@ Use these reports to learn how incidents unfold in real environments, how teams 
   In-depth incident investigations with adversary timelines, tools, techniques, indicators and defensive lessons.
 - **CISA Cybersecurity Advisories** — https://www.cisa.gov/news-events/cybersecurity-advisories  
   Government-published technical advisories and mitigations for real threats.
+- [ARTEX — AI Agent Attack and Detection Report](./artex-ai-agent-attack-detection-report.md)  
+  An authored attack-and-detection scenario spanning web, Linux, Windows, Active Directory, Kubernetes and Azure. It is a scenario/report, not independently verified proof of a real breach.
 
 ## Reliability and production failures
 
