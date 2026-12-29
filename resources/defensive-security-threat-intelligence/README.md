@@ -24,6 +24,11 @@
 - **CISA Cybersecurity Advisories** — https://www.cisa.gov/news-events/cybersecurity-advisories  
   Defensive advisories and technical information about threats and vulnerabilities.
 
+## Curated learning notes
+
+- [Well-Kept Secrets — Visual Cryptography Explainer](./well-kept-secrets-cryptography-explainer.md)  
+  Introductory visual learning for cryptography concepts and their role in secure systems.
+
 ## Practical SOC exercises
 
 1. Ingest Windows and Linux logs into a lab SIEM.
