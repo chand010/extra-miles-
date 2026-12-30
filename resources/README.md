@@ -10,6 +10,7 @@ A curated personal library of books, courses, technical writeups, documentation,
 - [Operating Systems](./operating-systems/)
 - [Defensive Security, SOC & Threat Intelligence](./defensive-security-threat-intelligence/)
 - [Cloud & DevOps](./cloud-devops/)
+- [AI & LLM Security](./ai-security/)
 - [Software Development & System Design](./software-development/)
 - [Real-World Case Studies](./real-world-case-studies/)
 
