@@ -4,7 +4,7 @@ A curated personal library of books, courses, technical writeups, documentation,
 
 ## Categories
 
-- [Exploit Development](./exploit-development/)
+- [Exploit Development & Vulnerability Research](./exploit-development/)
 - [Web Application Security](./web-application-security/)
 - [Networking](./networking/)
 - [Operating Systems](./operating-systems/)
@@ -13,6 +13,10 @@ A curated personal library of books, courses, technical writeups, documentation,
 - [AI & LLM Security](./ai-security/)
 - [Software Development & System Design](./software-development/)
 - [Real-World Case Studies](./real-world-case-studies/)
+
+## Featured learning paths
+
+- [CVE Hunting & Your First Vulnerability Disclosure](./exploit-development/cve-hunting-and-first-cve-roadmap.md) — Target selection, root-cause analysis, patch diffing, variant analysis, fuzzing, CodeQL, reporting and CVE assignment.
 
 ## Resource entry format
 
