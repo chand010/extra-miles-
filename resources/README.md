@@ -11,6 +11,7 @@ A curated personal library of books, courses, technical writeups, documentation,
 - [Defensive Security, SOC & Threat Intelligence](./defensive-security-threat-intelligence/)
 - [Cloud & DevOps](./cloud-devops/)
 - [AI & LLM Security](./ai-security/)
+  - [Microsoft AI Agents for Beginners](./ai-security/microsoft-ai-agents-for-beginners.md) — 18-lesson curriculum for agent design, tools, RAG, MCP/A2A, production deployment, local agents and agent security.
 - [Software Development & System Design](./software-development/)
 - [Real-World Case Studies](./real-world-case-studies/)
 - [Cyber & Technology Intelligence](./tech-intelligence/)
