@@ -16,6 +16,7 @@ Start with the [resource index](./resources/README.md), then explore:
 - [Cloud & DevOps](./resources/cloud-devops/)
 - [Software Development & System Design](./resources/software-development/)
 - [Real-World Case Studies](./resources/real-world-case-studies/)
+- [Cyber & Technology Intelligence](./resources/tech-intelligence/)
 
 ## How to use Extra Mile
 
