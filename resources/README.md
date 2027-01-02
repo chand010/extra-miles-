@@ -13,10 +13,12 @@ A curated personal library of books, courses, technical writeups, documentation,
 - [AI & LLM Security](./ai-security/)
 - [Software Development & System Design](./software-development/)
 - [Real-World Case Studies](./real-world-case-studies/)
+- [Cyber & Technology Intelligence](./tech-intelligence/)
 
 ## Featured learning paths
 
 - [CVE Hunting & Your First Vulnerability Disclosure](./exploit-development/cve-hunting-and-first-cve-roadmap.md) — Target selection, root-cause analysis, patch diffing, variant analysis, fuzzing, CodeQL, reporting and CVE assignment.
+- [Cyber & Technology Intelligence — 2 January 2027](./tech-intelligence/2027-01-02-cyber-tech-intelligence.md) — Practical research digest across AI vulnerability discovery, exploit-chain analysis, PQC, cloud observability, agent security and CI/CD.
 
 ## Resource entry format
 
